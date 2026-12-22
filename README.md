@@ -45,18 +45,24 @@ Plug every player, the mixer and your laptop into the same switch or hub.
 
 ## Reporting a bug
 
-Open a **[bug report](https://github.com/gaffware/conduit/issues/new/choose)**. The form asks for everything needed, including your log file:
+**Email [conduit@gaffware.com](mailto:conduit@gaffware.com?subject=Conduit%20bug%20report)** with your log files attached. Emailed logs stay private, and you don't need a GitHub account.
 
-- In Conduit: **Help → About → Open log folder**, or
-- Paste `%APPDATA%\Gaffware\Conduit` into the File Explorer address bar.
+Please include:
 
-Logs can contain track titles and artist names, so check them before attaching if that matters to you.
+- what went wrong, and what you expected to happen
+- roughly what time it happened
+- your players and mixer
+- your Conduit version, shown in **About**
 
-You'll need a free GitHub account to file an issue. If you'd rather not create one, email instead (below).
+To find your logs, open **About > Report a bug** in Conduit and choose **Open log folder**, or paste `%APPDATA%\Gaffware\Conduit` into the File Explorer address bar. Attach the most recently dated logs, or the ones from when the problem happened.
+
+### Prefer GitHub?
+
+You can also open a **[bug report](https://github.com/gaffware/conduit/issues/new/choose)** here. Issues are public, and logs name your tracks, your hardware and your Windows user name, so please email the logs and mention the issue number.
 
 ## Feedback and contact
 
-General feedback, questions, or bug reports without a GitHub account: **conduit@gaffware.com**
+Feedback and questions are welcome at the same address: **[conduit@gaffware.com](mailto:conduit@gaffware.com)**
 
 ## Credits
 

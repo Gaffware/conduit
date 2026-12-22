@@ -6,8 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing Conduit! The more detail you give, the faster it gets fixed.
-        **Please attach your log file** — it's the single most useful thing you can send.
+        Thanks for testing Conduit!
+        **The best way to report a bug is by email: [conduit@gaffware.com](mailto:conduit@gaffware.com?subject=Conduit%20bug%20report)**, with your log files attached. Emailed logs stay private.
+        If you'd rather use GitHub, fill in this form. Everything you post here is public.
 
   - type: input
     id: version
@@ -51,9 +52,25 @@ body:
       required: true
 
   - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Conduit is affected?
+      multiple: true
+      options:
+        - Set list creation
+        - Audio recording
+        - Live track / BPM / beat information
+        - OSC (Open Sound Control) output to visual software
+        - Installing or starting Conduit
+        - Something else
+    validations:
+      required: true
+
+  - type: dropdown
     id: osc-target
     attributes:
-      label: Where is Conduit sending OSC (Open Sound Control) data?
+      label: Where is Conduit sending OSC (Open Sound Control) data, if anywhere?
+      description: Skip this if you're not using OSC output.
       multiple: true
       options:
         - Resolume
@@ -61,8 +78,6 @@ body:
         - Notch
         - OBS (Open Broadcaster Software)
         - Other (please say below)
-    validations:
-      required: true
 
   - type: textarea
     id: what-happened
@@ -87,6 +102,15 @@ body:
         2. Load a track on deck 2
         3. ...
 
+  - type: textarea
+    id: setlist
+    attributes:
+      label: Set list details (if the bug is about set lists)
+      description: |
+        Roughly how many tracks were in the set? Was anything missing, duplicated, out of order or mis-timed?
+        Did it go wrong while recording the set, or when saving or exporting it?
+        If you can, email the set list file Conduit produced along with your logs.
+
   - type: dropdown
     id: bpm-effects
     attributes:
@@ -102,13 +126,12 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Log file
+      label: Log file (optional)
       description: |
-        Drag your log file into this box. To find it, use **Help → About → Open log folder**,
+        Please email your logs to conduit@gaffware.com and mention this issue, rather than attaching them here.
+        Logs name your tracks, your hardware and your Windows user name, and anything attached here is public.
+        To find them, open **About > Report a bug** in Conduit and choose **Open log folder**,
         or paste `%APPDATA%\Gaffware\Conduit` into the File Explorer address bar.
-        Note: logs can include track titles and artist names. Remove anything you'd rather not share publicly.
-    validations:
-      required: true
 
   - type: textarea
     id: extra
