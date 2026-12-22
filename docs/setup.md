@@ -52,11 +52,18 @@ Skip this section if you only want a setlist. To record sound, you need an audio
 
 ### XDJ-XZ
 
-Connect **MASTER 2** on the XZ to the line inputs on your audio interface, then connect the interface to your laptop by USB.
+Connect either **MASTER** or **BOOTH** on the XZ to the line inputs on your audio interface, then connect the interface to your laptop by USB.
 
-![XDJ-XZ MASTER 2 output into an audio interface, which connects to the laptop by USB](images/audio-xz.png)
+![XDJ-XZ MASTER or BOOTH output into an audio interface, which connects to the laptop by USB](images/audio-xz.png)
 
-The master level knob also controls MASTER 2, so changing the master volume during a set changes the recording level. If BOOTH is free, you can use that instead: it has its own level knob, and its sockets are 1/4-inch jacks.
+**The output you choose affects your recording level:**
+
+| Output | Sockets | Recording level changes when you turn |
+| --- | --- | --- |
+| MASTER 2 | RCA | the **MASTER LEVEL** knob |
+| BOOTH | 1/4-inch jack | the **BOOTH LEVEL** knob |
+
+Pick the one you're least likely to adjust during your set. Set your recording level with that knob where you'll have it on the night, and leave some headroom in case you turn it up.
 
 The XZ's own USB audio input can't be recorded in Conduit, which is why you need the interface.
 
@@ -87,6 +94,7 @@ Setlists and recordings are saved in `Documents\Conduit`.
 | An input says "Can't be recorded from" | Windows can't read that input's format. The XZ's USB audio does this. Use an audio interface. |
 | "Audio off: ... not found" | Reconnect your interface, then tick **Record audio** again. |
 | "Very quiet" appears under the meter | Turn up the gain on your interface, or the output level on your mixer. |
+| The recording gets louder or quieter partway through | The level knob for that output was turned during the set. On the XZ, that's MASTER LEVEL or BOOTH LEVEL. |
 | The recording is distorted | Turn down the interface gain. If it still distorts, turn down the mixer's output. |
 
 Still stuck? Email **[conduit@gaffware.com](mailto:conduit@gaffware.com?subject=Conduit%20setup%20help)** with your log files attached. To find them, open **About > Report a bug** in Conduit and choose **Open log folder**.
