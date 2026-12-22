@@ -6,8 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing Conduit! The more detail you give, the faster it gets fixed.
-        **Please attach your log file** — it's the single most useful thing you can send.
+        Thanks for testing Conduit!
+        **The best way to report a bug is by email: [conduit@gaffware.com](mailto:conduit@gaffware.com?subject=Conduit%20bug%20report)**, with your log files attached. Emailed logs stay private.
+        If you'd rather use GitHub, fill in this form. Everything you post here is public.
 
   - type: input
     id: version
@@ -102,13 +103,12 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Log file
+      label: Log file (optional)
       description: |
-        Drag your log file into this box. To find it, use **Help → About → Open log folder**,
+        Please email your logs to conduit@gaffware.com and mention this issue, rather than attaching them here.
+        Logs name your tracks, your hardware and your Windows user name, and anything attached here is public.
+        To find them, open **About > Report a bug** in Conduit and choose **Open log folder**,
         or paste `%APPDATA%\Gaffware\Conduit` into the File Explorer address bar.
-        Note: logs can include track titles and artist names. Remove anything you'd rather not share publicly.
-    validations:
-      required: true
 
   - type: textarea
     id: extra
