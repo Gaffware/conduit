@@ -52,9 +52,25 @@ body:
       required: true
 
   - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Conduit is affected?
+      multiple: true
+      options:
+        - Set list creation
+        - Audio recording
+        - Live track / BPM / beat information
+        - OSC (Open Sound Control) output to visual software
+        - Installing or starting Conduit
+        - Something else
+    validations:
+      required: true
+
+  - type: dropdown
     id: osc-target
     attributes:
-      label: Where is Conduit sending OSC (Open Sound Control) data?
+      label: Where is Conduit sending OSC (Open Sound Control) data, if anywhere?
+      description: Leave as None if you're not using OSC output.
       multiple: true
       options:
         - Resolume
@@ -62,8 +78,6 @@ body:
         - Notch
         - OBS (Open Broadcaster Software)
         - Other (please say below)
-    validations:
-      required: true
 
   - type: textarea
     id: what-happened
@@ -87,6 +101,15 @@ body:
         1. Start Conduit
         2. Load a track on deck 2
         3. ...
+
+  - type: textarea
+    id: setlist
+    attributes:
+      label: Set list details (if the bug is about set lists)
+      description: |
+        Roughly how many tracks were in the set? Was anything missing, duplicated, out of order or mis-timed?
+        Did it go wrong while recording the set, or when saving or exporting it?
+        If you can, email the set list file Conduit produced along with your logs.
 
   - type: dropdown
     id: bpm-effects
