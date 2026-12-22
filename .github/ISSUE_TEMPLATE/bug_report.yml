@@ -70,7 +70,7 @@ body:
     id: osc-target
     attributes:
       label: Where is Conduit sending OSC (Open Sound Control) data, if anywhere?
-      description: Leave as None if you're not using OSC output.
+      description: Skip this if you're not using OSC output.
       multiple: true
       options:
         - Resolume
