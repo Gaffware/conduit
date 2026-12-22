@@ -23,25 +23,11 @@ The beta builds aren't code-signed yet, so Windows will be cautious:
 
 ## Connecting your gear
 
-Connect your laptop by network cable to a spare LINK port on your DJ hardware, or to the switch the hardware shares. A USB cable is not enough.
+Use a network cable for track names and, if you want to record the sound, an audio interface as well.
 
-### XDJ-XZ straight to the laptop
+![The network cable carries track names from the XDJ-XZ to the laptop; the audio cable carries sound through an audio interface](docs/images/setup-overview.png)
 
-Run one network cable from a spare LINK port on the XZ to your laptop.
-
-![XDJ-XZ connected directly to a laptop with one network cable](docs/images/setup-xz-direct.png)
-
-### XDJ-XZ through a switch
-
-If you have CDJs too and no spare LINK port, plug the XZ, the CDJs and your laptop into the same network switch.
-
-![XDJ-XZ and laptop both connected to a network switch](docs/images/setup-xz-switch.png)
-
-### CDJs and a mixer
-
-Plug every player, the mixer and your laptop into the same switch or hub.
-
-![Two CDJs, a mixer and a laptop all connected to one network switch](docs/images/setup-cdj-booth.png)
+**[Read the setup guide](docs/setup.md)** for diagrams of each setup, how to set your recording level, and troubleshooting.
 
 ## Reporting a bug
 
