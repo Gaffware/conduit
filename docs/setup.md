@@ -52,7 +52,7 @@ Skip this section if you only want a setlist. To record sound, you need an audio
 
 ### XDJ-XZ
 
-Connect either **MASTER** or **BOOTH** on the XZ to the line inputs on your audio interface, then connect the interface to your laptop by USB.
+Connect **MASTER 1**, **MASTER 2** or **BOOTH** on the XZ to the line inputs on your audio interface, then connect the interface to your laptop by USB.
 
 ![XDJ-XZ MASTER or BOOTH output into an audio interface, which connects to the laptop by USB](images/audio-xz.png)
 
@@ -60,10 +60,13 @@ Connect either **MASTER** or **BOOTH** on the XZ to the line inputs on your audi
 
 | Output | Sockets | Recording level changes when you turn |
 | --- | --- | --- |
+| MASTER 1 | XLR | the **MASTER LEVEL** knob |
 | MASTER 2 | RCA | the **MASTER LEVEL** knob |
 | BOOTH | 1/4-inch jack | the **BOOTH LEVEL** knob |
 
-Pick the one you're least likely to adjust during your set. Set your recording level with that knob where you'll have it on the night, and leave some headroom in case you turn it up.
+Which one is best depends on your own setup: which outputs are already feeding speakers, which cables you have, and which inputs your interface takes. If you can, pick the one you're least likely to adjust during your set. Set your recording level with that knob where you'll have it on the night, and leave some headroom in case you turn it up.
+
+Not sure which to use? Email **[conduit@gaffware.com](mailto:conduit@gaffware.com?subject=Conduit%20audio%20setup)** with your player or mixer model and your audio interface.
 
 The XZ's own USB audio input can't be recorded in Conduit, which is why you need the interface.
 
